@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:block",
+  "pools": [
+    {
+      "rolls": 1,
+      "condition": {
+        "type": "minecraft:survives_explosion"
+      },
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "amethystcaves:reinforced_amethyst"
+        }
+      ]
+    }
+  ],
+  "random_sequence": "amethystcaves:blocks/reinforced_amethyst"
+}

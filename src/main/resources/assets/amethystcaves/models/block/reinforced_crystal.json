@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "amethystcaves:block/reinforced_crystal"
+  }
+}

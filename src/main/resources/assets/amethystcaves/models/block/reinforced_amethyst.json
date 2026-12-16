@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "amethystcaves:block/reinforced_amethyst"
+  }
+}

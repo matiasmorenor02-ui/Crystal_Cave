@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "amethystcaves",
+  "version": "${version}",
+  "name": "Amethyst Caves",
+  "description": "Un bioma de cuevas de amatista.",
+  "license": "All-Rights-Reserved",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.amethystcaves.AmethystCaves"
+    ],
+    "client": [
+      "com.amethystcaves.client.AmethystCavesClient"
+    ]
+  },
+  "mixins": [
+    "amethystcaves.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.4",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "is_3d": true,
+        "noise": "amethystcaves:amethyst_bands",
+        "min_threshold": -0.45,
+        "max_threshold": -0.25
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "minecraft:calcite"
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "is_3d": true,
+        "noise": "amethystcaves:amethyst_bands",
+        "min_threshold": 0.25,
+        "max_threshold": 0.45
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "minecraft:calcite"
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "is_3d": true,
+        "noise": "amethystcaves:amethyst_bands",
+        "min_threshold": -0.1,
+        "max_threshold": 0.1
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "amethystcaves:reinforced_amethyst"
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:noise_threshold",
+        "is_3d": true,
+        "noise": "amethystcaves:amethyst_bands",
+        "min_threshold": 0.55,
+        "max_threshold": 100.0
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "amethystcaves:reinforced_amethyst"
+      }
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": "minecraft:amethyst_block"
+    }
+  ]
+}

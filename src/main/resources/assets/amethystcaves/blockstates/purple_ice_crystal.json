@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "amethystcaves:block/purple_ice_crystal",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "amethystcaves:block/purple_ice_crystal",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "amethystcaves:block/purple_ice_crystal",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "amethystcaves:block/purple_ice_crystal",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "amethystcaves:block/purple_ice_crystal"
+    },
+    "facing=west": {
+      "model": "amethystcaves:block/purple_ice_crystal",
+      "x": 90,
+      "y": 270
+    }
+  }
+}
