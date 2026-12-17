@@ -1,0 +1,1059 @@
+{
+  "type": "minecraft:overlay",
+  "features": [
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 2,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 4
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 4
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": -1,
+          "y": 0,
+          "z": 0
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 4
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 2
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 4
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_amethyst"
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "minecraft:calcite"
+            }
+          },
+          {
+            "height": 1,
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": 0,
+          "z": -1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:calcite"
+                  },
+                  "weight": 1
+                },
+                {
+                  "data": {
+                    "id": "amethystcaves:reinforced_amethyst"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 1,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:calcite"
+                  },
+                  "weight": 1
+                },
+                {
+                  "data": {
+                    "id": "amethystcaves:reinforced_amethyst"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": 1,
+          "y": 0,
+          "z": -1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:calcite"
+                  },
+                  "weight": 1
+                },
+                {
+                  "data": {
+                    "id": "amethystcaves:reinforced_amethyst"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": -1,
+          "y": 0,
+          "z": 1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:block_column",
+        "direction": "down",
+        "allowed_placement": {
+          "type": "minecraft:matching_block_tag",
+          "tag": "minecraft:air"
+        },
+        "prioritize_tip": true,
+        "layers": [
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 1,
+              "max_inclusive": 3
+            },
+            "provider": {
+              "type": "minecraft:weighted",
+              "entries": [
+                {
+                  "data": {
+                    "id": "minecraft:calcite"
+                  },
+                  "weight": 1
+                },
+                {
+                  "data": {
+                    "id": "amethystcaves:reinforced_amethyst"
+                  },
+                  "weight": 1
+                }
+              ]
+            }
+          },
+          {
+            "height": {
+              "type": "minecraft:uniform",
+              "min_inclusive": 0,
+              "max_inclusive": 1
+            },
+            "provider": {
+              "id": "amethystcaves:reinforced_crystal",
+              "properties": {
+                "facing": "down",
+                "waterlogged": "false"
+              }
+            }
+          }
+        ]
+      },
+      "placement": [
+        {
+          "type": "minecraft:offset",
+          "x": -1,
+          "y": 0,
+          "z": -1
+        },
+        {
+          "type": "minecraft:environment_scan",
+          "direction_of_search": "up",
+          "max_steps": 8,
+          "allowed_search_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "minecraft:air"
+          },
+          "target_condition": {
+            "type": "minecraft:matching_block_tag",
+            "tag": "amethystcaves:pillar_anchors"
+          }
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 0,
+          "y": -1,
+          "z": 0
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "to_place": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:amethyst_cluster",
+                "properties": {
+                  "facing": "east",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:reinforced_crystal",
+                "properties": {
+                  "facing": "east",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:purple_ice_crystal",
+                "properties": {
+                  "facing": "east",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 5
+        },
+        {
+          "type": "minecraft:offset",
+          "x": 2,
+          "y": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -2,
+            "max_inclusive": 3
+          },
+          "z": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -1,
+            "max_inclusive": 1
+          }
+        },
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "amethystcaves:reinforced_amethyst",
+                  "minecraft:calcite"
+                ],
+                "offset": [
+                  -1,
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "to_place": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:amethyst_cluster",
+                "properties": {
+                  "facing": "west",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:reinforced_crystal",
+                "properties": {
+                  "facing": "west",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:purple_ice_crystal",
+                "properties": {
+                  "facing": "west",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 5
+        },
+        {
+          "type": "minecraft:offset",
+          "x": -2,
+          "y": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -2,
+            "max_inclusive": 3
+          },
+          "z": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -1,
+            "max_inclusive": 1
+          }
+        },
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "amethystcaves:reinforced_amethyst",
+                  "minecraft:calcite"
+                ],
+                "offset": [
+                  1,
+                  0,
+                  0
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "to_place": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:amethyst_cluster",
+                "properties": {
+                  "facing": "south",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:reinforced_crystal",
+                "properties": {
+                  "facing": "south",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:purple_ice_crystal",
+                "properties": {
+                  "facing": "south",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 5
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -1,
+            "max_inclusive": 1
+          },
+          "y": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -2,
+            "max_inclusive": 3
+          },
+          "z": 2
+        },
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "amethystcaves:reinforced_amethyst",
+                  "minecraft:calcite"
+                ],
+                "offset": [
+                  0,
+                  0,
+                  -1
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "feature": {
+        "type": "minecraft:simple_block",
+        "to_place": {
+          "type": "minecraft:weighted",
+          "entries": [
+            {
+              "data": {
+                "id": "minecraft:amethyst_cluster",
+                "properties": {
+                  "facing": "north",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:reinforced_crystal",
+                "properties": {
+                  "facing": "north",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 2
+            },
+            {
+              "data": {
+                "id": "amethystcaves:purple_ice_crystal",
+                "properties": {
+                  "facing": "north",
+                  "waterlogged": "false"
+                }
+              },
+              "weight": 1
+            }
+          ]
+        }
+      },
+      "placement": [
+        {
+          "type": "minecraft:count",
+          "count": 5
+        },
+        {
+          "type": "minecraft:offset",
+          "x": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -1,
+            "max_inclusive": 1
+          },
+          "y": {
+            "type": "minecraft:uniform",
+            "min_inclusive": -2,
+            "max_inclusive": 3
+          },
+          "z": -2
+        },
+        {
+          "type": "minecraft:block_predicate_filter",
+          "predicate": {
+            "type": "minecraft:all_of",
+            "predicates": [
+              {
+                "type": "minecraft:matching_block_tag",
+                "tag": "minecraft:air"
+              },
+              {
+                "type": "minecraft:matching_blocks",
+                "blocks": [
+                  "amethystcaves:reinforced_amethyst",
+                  "minecraft:calcite"
+                ],
+                "offset": [
+                  0,
+                  0,
+                  1
+                ]
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

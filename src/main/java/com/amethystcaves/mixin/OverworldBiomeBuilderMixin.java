@@ -21,11 +21,12 @@ public class OverworldBiomeBuilderMixin {
 	private void amethystcaves$addAmethystCaves(
 			Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> output, CallbackInfo ci) {
 		Climate.Parameter full = Climate.Parameter.span(-1.0F, 1.0F);
-		// Ajusta estos rangos para que el bioma sea más o menos común.
+		// Bajo bosques y bosques oscuros. La temperatura y la humedad varían muy
+		// despacio, así que cada zona es grande. Estrecha los rangos para hacerla más rara.
 		output.accept(Pair.of(Climate.parameters(
-				Climate.Parameter.span(-0.45F, 0.55F), // temperatura
-				Climate.Parameter.span(-1.0F, -0.35F), // humedad
-				Climate.Parameter.span(-0.11F, 0.8F),  // continentalidad
+				Climate.Parameter.span(-0.15F, 0.2F),  // temperatura
+				Climate.Parameter.span(0.0F, 0.65F),   // humedad
+				Climate.Parameter.span(0.03F, 0.8F),   // continentalidad (tierra adentro)
 				full,                                  // erosión
 				Climate.Parameter.span(0.2F, 0.9F),    // profundidad (subterráneo)
 				full,                                  // rareza
