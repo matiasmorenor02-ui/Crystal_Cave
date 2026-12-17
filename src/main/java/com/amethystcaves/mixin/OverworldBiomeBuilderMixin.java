@@ -21,15 +21,16 @@ public class OverworldBiomeBuilderMixin {
 	private void amethystcaves$addAmethystCaves(
 			Consumer<Pair<Climate.ParameterPoint, ResourceKey<Biome>>> output, CallbackInfo ci) {
 		Climate.Parameter full = Climate.Parameter.span(-1.0F, 1.0F);
-		// Bajo bosques y bosques oscuros. La temperatura y la humedad varían muy
-		// despacio, así que cada zona es grande. Estrecha los rangos para hacerla más rara.
+		// Bajo bosques y bosques oscuros, pero solo en una franja estrecha de clima y con
+		// rareza positiva (la receta del Dappled Forest): sale poco y en manchas pequeñas.
+		// Ensancha los rangos para hacerlo más común, estréchalos para más raro.
 		output.accept(Pair.of(Climate.parameters(
-				Climate.Parameter.span(-0.15F, 0.2F),  // temperatura
-				Climate.Parameter.span(0.0F, 0.65F),   // humedad
+				Climate.Parameter.span(-0.12F, 0.18F), // temperatura
+				Climate.Parameter.span(0.1F, 0.65F),   // humedad
 				Climate.Parameter.span(0.03F, 0.8F),   // continentalidad (tierra adentro)
 				full,                                  // erosión
 				Climate.Parameter.span(0.2F, 0.9F),    // profundidad (subterráneo)
-				full,                                  // rareza
+				Climate.Parameter.span(0.05F, 1.0F),   // rareza: solo valores positivos, como el Dappled Forest
 				0.0F), AmethystCaves.AMETHYST_CAVES));
 	}
 }
