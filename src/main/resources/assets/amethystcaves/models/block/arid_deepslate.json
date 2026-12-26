@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "amethystcaves:block/arid_deepslate",
+    "end": "amethystcaves:block/arid_deepslate_top"
+  }
+}

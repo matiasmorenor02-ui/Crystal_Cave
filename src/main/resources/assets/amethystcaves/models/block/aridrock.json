@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "amethystcaves:block/aridrock",
+    "end": "amethystcaves:block/aridrock_top"
+  }
+}

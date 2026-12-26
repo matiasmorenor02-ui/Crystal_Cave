@@ -5,5 +5,22 @@
   "block.amethystcaves.reinforced_crystal": "Cristal reforzado",
   "item.amethystcaves.reinforced_crystal": "Cristal reforzado",
   "block.amethystcaves.purple_ice_crystal": "Cristal de hielo morado",
-  "item.amethystcaves.purple_ice_crystal": "Cristal de hielo morado"
+  "item.amethystcaves.purple_ice_crystal": "Cristal de hielo morado",
+  "block.amethystcaves.ancient_sand": "Arena antigua",
+  "item.amethystcaves.ancient_sand": "Arena antigua",
+  "block.amethystcaves.aridrock": "Roca árida",
+  "item.amethystcaves.aridrock": "Roca árida",
+  "block.amethystcaves.arid_deepslate": "Pizarra profunda árida",
+  "item.amethystcaves.arid_deepslate": "Pizarra profunda árida",
+  "block.amethystcaves.darkslate": "Pizarra oscura",
+  "item.amethystcaves.darkslate": "Pizarra oscura",
+  "block.amethystcaves.aspen_log": "Tronco de álamo temblón",
+  "item.amethystcaves.aspen_log": "Tronco de álamo temblón",
+  "block.amethystcaves.aspen_leaves": "Hojas de álamo temblón",
+  "item.amethystcaves.aspen_leaves": "Hojas de álamo temblón",
+  "block.amethystcaves.prickly_vines": "Enredaderas espinosas",
+  "item.amethystcaves.prickly_vines": "Enredaderas espinosas",
+  "block.amethystcaves.prickly_vines_plant": "Tallo de enredaderas espinosas",
+  "block.amethystcaves.redstone_cluster": "Cúmulo de redstone",
+  "item.amethystcaves.redstone_cluster": "Cúmulo de redstone"
 }

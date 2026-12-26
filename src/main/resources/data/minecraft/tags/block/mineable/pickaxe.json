@@ -3,6 +3,10 @@
   "values": [
     "amethystcaves:reinforced_amethyst",
     "amethystcaves:reinforced_crystal",
-    "amethystcaves:purple_ice_crystal"
+    "amethystcaves:purple_ice_crystal",
+    "amethystcaves:aridrock",
+    "amethystcaves:arid_deepslate",
+    "amethystcaves:darkslate",
+    "amethystcaves:redstone_cluster"
   ]
 }

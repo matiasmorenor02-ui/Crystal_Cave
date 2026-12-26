@@ -1,0 +1,30 @@
+{
+  "variants": {
+    "facing=down": {
+      "model": "amethystcaves:block/redstone_cluster",
+      "x": 180
+    },
+    "facing=east": {
+      "model": "amethystcaves:block/redstone_cluster",
+      "x": 90,
+      "y": 90
+    },
+    "facing=north": {
+      "model": "amethystcaves:block/redstone_cluster",
+      "x": 90
+    },
+    "facing=south": {
+      "model": "amethystcaves:block/redstone_cluster",
+      "x": 90,
+      "y": 180
+    },
+    "facing=up": {
+      "model": "amethystcaves:block/redstone_cluster"
+    },
+    "facing=west": {
+      "model": "amethystcaves:block/redstone_cluster",
+      "x": 90,
+      "y": 270
+    }
+  }
+}

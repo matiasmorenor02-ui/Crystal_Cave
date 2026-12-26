@@ -5,5 +5,22 @@
   "block.amethystcaves.reinforced_crystal": "Reinforced Crystal",
   "item.amethystcaves.reinforced_crystal": "Reinforced Crystal",
   "block.amethystcaves.purple_ice_crystal": "Purple Ice Crystal",
-  "item.amethystcaves.purple_ice_crystal": "Purple Ice Crystal"
+  "item.amethystcaves.purple_ice_crystal": "Purple Ice Crystal",
+  "block.amethystcaves.ancient_sand": "Ancient Sand",
+  "item.amethystcaves.ancient_sand": "Ancient Sand",
+  "block.amethystcaves.aridrock": "Aridrock",
+  "item.amethystcaves.aridrock": "Aridrock",
+  "block.amethystcaves.arid_deepslate": "Arid Deepslate",
+  "item.amethystcaves.arid_deepslate": "Arid Deepslate",
+  "block.amethystcaves.darkslate": "Darkslate",
+  "item.amethystcaves.darkslate": "Darkslate",
+  "block.amethystcaves.aspen_log": "Aspen Log",
+  "item.amethystcaves.aspen_log": "Aspen Log",
+  "block.amethystcaves.aspen_leaves": "Aspen Leaves",
+  "item.amethystcaves.aspen_leaves": "Aspen Leaves",
+  "block.amethystcaves.prickly_vines": "Prickly Vines",
+  "item.amethystcaves.prickly_vines": "Prickly Vines",
+  "block.amethystcaves.prickly_vines_plant": "Prickly Vines Plant",
+  "block.amethystcaves.redstone_cluster": "Redstone Cluster",
+  "item.amethystcaves.redstone_cluster": "Redstone Cluster"
 }

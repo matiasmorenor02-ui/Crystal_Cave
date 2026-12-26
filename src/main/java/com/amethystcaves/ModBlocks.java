@@ -2,11 +2,18 @@ package com.amethystcaves;
 
 import java.util.function.Function;
 
+import com.amethystcaves.block.PricklyVinesBlock;
+import com.amethystcaves.block.PricklyVinesPlantBlock;
+
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.registry.FlammableBlockRegistry;
 import net.minecraft.core.Registry;
+import net.minecraft.core.particles.ColorParticleOption;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
+import net.minecraft.util.ColorRGBA;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.CreativeModeTabs;
 import net.minecraft.world.item.Item;
@@ -14,6 +21,10 @@ import net.minecraft.world.level.block.AmethystBlock;
 import net.minecraft.world.level.block.AmethystClusterBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
+import net.minecraft.world.level.block.ColoredFallingBlock;
+import net.minecraft.world.level.block.RotatedPillarBlock;
+import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
+import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 public final class ModBlocks {
@@ -32,21 +43,76 @@ public final class ModBlocks {
 			properties -> new AmethystClusterBlock(7.0F, 10.0F, properties),
 			BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_CLUSTER));
 
+	public static final Block ANCIENT_SAND = register("ancient_sand",
+			properties -> new ColoredFallingBlock(new ColorRGBA(0xFFD6B57E), properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.SAND));
+
+	public static final Block ARIDROCK = register("aridrock",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.STONE));
+
+	public static final Block ARID_DEEPSLATE = register("arid_deepslate",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE));
+
+	public static final Block DARKSLATE = register("darkslate",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE));
+
+	public static final Block ASPEN_LOG = register("aspen_log",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LOG));
+
+	public static final Block ASPEN_LEAVES = register("aspen_leaves",
+			properties -> new UntintedParticleLeavesBlock(0.01F,
+					ColorParticleOption.create(ParticleTypes.TINTED_LEAVES, 0xFFD9A520),
+					AmbientLeavesBlockSoundPlayer.noAmbientSound(), properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LEAVES));
+
+	public static final Block PRICKLY_VINES = register("prickly_vines",
+			PricklyVinesBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.WEEPING_VINES));
+
+	public static final Block PRICKLY_VINES_PLANT = registerWithoutItem("prickly_vines_plant",
+			PricklyVinesPlantBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.WEEPING_VINES_PLANT));
+
+	public static final Block REDSTONE_CLUSTER = register("redstone_cluster",
+			properties -> new AmethystClusterBlock(7.0F, 10.0F, properties),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_CLUSTER));
+
 	private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory,
 			BlockBehaviour.Properties properties) {
-		ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, AmethystCaves.id(name));
+		Block block = registerWithoutItem(name, factory, properties);
 		ResourceKey<Item> itemKey = ResourceKey.create(Registries.ITEM, AmethystCaves.id(name));
-		Block block = factory.apply(properties.setId(blockKey));
-		Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
 		Registry.register(BuiltInRegistries.ITEM, itemKey, new BlockItem(block, new Item.Properties().setId(itemKey)));
 		return block;
 	}
 
+	private static Block registerWithoutItem(String name, Function<BlockBehaviour.Properties, Block> factory,
+			BlockBehaviour.Properties properties) {
+		ResourceKey<Block> blockKey = ResourceKey.create(Registries.BLOCK, AmethystCaves.id(name));
+		Block block = factory.apply(properties.setId(blockKey));
+		Registry.register(BuiltInRegistries.BLOCK, blockKey, block);
+		return block;
+	}
+
 	public static void init() {
+		FlammableBlockRegistry.getDefaultInstance().add(ASPEN_LOG, 5, 5);
+		FlammableBlockRegistry.getDefaultInstance().add(ASPEN_LEAVES, 30, 60);
+
 		CreativeModeTabEvents.modifyOutputEvent(CreativeModeTabs.BUILDING_BLOCKS).register(content -> {
 			content.accept(REINFORCED_AMETHYST);
 			content.accept(REINFORCED_CRYSTAL);
 			content.accept(PURPLE_ICE_CRYSTAL);
+			content.accept(ANCIENT_SAND);
+			content.accept(ARIDROCK);
+			content.accept(ARID_DEEPSLATE);
+			content.accept(DARKSLATE);
+			content.accept(ASPEN_LOG);
+			content.accept(ASPEN_LEAVES);
+			content.accept(PRICKLY_VINES);
+			content.accept(REDSTONE_CLUSTER);
 		});
 	}
 

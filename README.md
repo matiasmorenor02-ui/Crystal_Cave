@@ -7,6 +7,10 @@ Añade un bioma subterráneo: **Cuevas de amatista**.
 - Columnas de amatista reforzada rematadas con cristal reforzado.
 - Receta: bloque de amatista + calcita = amatista reforzada.
 
+Bloques extra (por ahora solo en creativo o con `/give`, no se generan en el mundo):
+arena antigua, roca árida, pizarra profunda árida, pizarra oscura, tronco y hojas de álamo temblón,
+enredaderas espinosas y cúmulo de redstone.
+
 Requiere Fabric Loader 0.20.1+, Fabric API y Java 25. No usa TerraBlender.
 
 ## Compilar
