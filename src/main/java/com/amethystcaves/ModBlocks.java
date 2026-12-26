@@ -1,5 +1,6 @@
 package com.amethystcaves;
 
+import java.lang.reflect.Constructor;
 import java.util.Optional;
 import java.util.function.Function;
 
@@ -23,9 +24,11 @@ import net.minecraft.world.level.block.AmethystClusterBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.ColoredFallingBlock;
+import net.minecraft.world.level.block.PointedDripstoneBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
 import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.BlockState;
 
 public final class ModBlocks {
 	public static final Block REINFORCED_AMETHYST = register("reinforced_amethyst",
@@ -50,6 +53,11 @@ public final class ModBlocks {
 	public static final Block ARIDROCK = register("aridrock",
 			RotatedPillarBlock::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.STONE));
+
+	// Mismo comportamiento que el pointed dripstone; crece bajo la roca árida.
+	public static final Block ARIDROCK_SPIKE = register("aridrock_spike",
+			ModBlocks::createSpike,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.POINTED_DRIPSTONE));
 
 	public static final Block ARID_DEEPSLATE = register("arid_deepslate",
 			RotatedPillarBlock::new,
@@ -93,6 +101,38 @@ public final class ModBlocks {
 			Block::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE));
 
+	// Busca el constructor de PointedDripstoneBlock por tipos, sin depender de su orden.
+	private static Block createSpike(BlockBehaviour.Properties properties) {
+		try {
+			for (Constructor<?> constructor : PointedDripstoneBlock.class.getDeclaredConstructors()) {
+				Class<?>[] types = constructor.getParameterTypes();
+				Object[] args = new Object[types.length];
+				boolean usable = true;
+
+				for (int i = 0; i < types.length; i++) {
+					if (types[i] == BlockBehaviour.Properties.class) {
+						args[i] = properties;
+					} else if (types[i] == BlockState.class) {
+						args[i] = ARIDROCK.defaultBlockState();
+					} else if (types[i] == Block.class) {
+						args[i] = ARIDROCK;
+					} else {
+						usable = false;
+					}
+				}
+
+				if (usable) {
+					constructor.setAccessible(true);
+					return (Block) constructor.newInstance(args);
+				}
+			}
+		} catch (ReflectiveOperationException e) {
+			throw new IllegalStateException("No se pudo crear aridrock_spike", e);
+		}
+
+		throw new IllegalStateException("Constructor de PointedDripstoneBlock no reconocido");
+	}
+
 	private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory,
 			BlockBehaviour.Properties properties) {
 		Block block = registerWithoutItem(name, factory, properties);
@@ -119,6 +159,7 @@ public final class ModBlocks {
 			content.accept(PURPLE_ICE_CRYSTAL);
 			content.accept(ANCIENT_SAND);
 			content.accept(ARIDROCK);
+			content.accept(ARIDROCK_SPIKE);
 			content.accept(ANCIENT_SANDSTONE);
 			content.accept(LAYERED_ANCIENT_SANDSTONE);
 			content.accept(LAYERED_SANDSTONE);

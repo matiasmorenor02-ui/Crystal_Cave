@@ -5,7 +5,7 @@
       "feature": {
         "type": "minecraft:speleothem",
         "base_block": "amethystcaves:aridrock",
-        "pointed_block": "minecraft:pointed_dripstone",
+        "pointed_block": "amethystcaves:aridrock_spike",
         "replaceable_blocks": "#amethystcaves:arid_spike_replaceable_blocks"
       },
       "placement": [
@@ -42,7 +42,7 @@
       "feature": {
         "type": "minecraft:speleothem",
         "base_block": "amethystcaves:aridrock",
-        "pointed_block": "minecraft:pointed_dripstone",
+        "pointed_block": "amethystcaves:aridrock_spike",
         "replaceable_blocks": "#amethystcaves:arid_spike_replaceable_blocks"
       },
       "placement": [

@@ -23,9 +23,9 @@ import net.minecraft.world.level.biome.Climate;
  */
 @Mixin(Climate.ParameterList.class)
 public abstract class ClimateParameterListMixin<T> {
-	/** Profundidad desde la que empieza la cueva (0.2, cuantizada como en Climate). */
+	/** Profundidad desde la que empieza la cueva (0.05, unos 6 bloques bajo la superficie; cuantizada como en Climate). */
 	@Unique
-	private static final long amethystcaves$MIN_DEPTH = 2000L;
+	private static final long amethystcaves$MIN_DEPTH = 500L;
 
 	@Unique
 	private T amethystcaves$desertCaves;
