@@ -6,6 +6,7 @@ import com.amethystcaves.AmethystCaves;
 import com.amethystcaves.ModBlocks;
 
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.Direction;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.tags.FluidTags;
 import net.minecraft.tags.TagKey;
@@ -13,6 +14,7 @@ import net.minecraft.world.level.WorldGenLevel;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.block.state.properties.Property;
 import net.minecraft.world.level.chunk.ChunkAccess;
 
 /** Anillos irregulares de calor alrededor de los lagos de lava de la deepslate. */
@@ -105,9 +107,52 @@ public final class LavaHeatRings {
 						continue;
 					}
 					level.setBlock(pos.set(wx, wy, wz), block.defaultBlockState(), 2);
+					decorate(level, block, new BlockPos(wx, wy, wz), noise(seed + 2L, wx * 7.31F, wy * 7.31F, wz * 7.31F),
+							(wx * 73428767 ^ wy * 9122719 ^ wz * 438289) ^ (int) seed);
 				}
 			}
 		}
+	}
+
+	/** Pone cúmulos, espeleotemas y géiseres sobre su propio anillo. */
+	private static void decorate(WorldGenLevel level, Block ground, BlockPos pos, float cluster, int hash) {
+		int roll = Math.floorMod(hash ^ (hash >>> 15), 1000);
+		BlockPos above = pos.above();
+
+		if (ground == ModBlocks.DARKSLATE_HEAT_LEVEL_1) {
+			if (roll < (cluster > 0.2F ? 200 : 40) && level.getBlockState(above).isAir()) {
+				level.setBlock(above, ModBlocks.DARKSLATE_CLUSTER.defaultBlockState(), 2);
+			}
+		} else if (ground == ModBlocks.DARKSLATE_HEAT_LEVEL_2) {
+			if (roll < 12 && level.getBlockState(above).isAir()) {
+				level.setBlock(above, ModBlocks.MAGMATIC_GEYSER.defaultBlockState(), 2);
+			} else if (roll < 100) {
+				spike(level, pos, Direction.UP, 1 + roll % 3);
+				spike(level, pos, Direction.DOWN, 1 + roll % 3);
+			}
+		}
+	}
+
+	private static void spike(WorldGenLevel level, BlockPos ground, Direction direction, int length) {
+		int space = 0;
+		while (space < length && level.getBlockState(ground.relative(direction, space + 1)).isAir()) {
+			space++;
+		}
+
+		for (int i = 0; i < space; i++) {
+			String thickness = i == space - 1 ? "tip" : i == space - 2 ? "frustum" : "base";
+			BlockState state = with(ModBlocks.DARKSLATE_SPIKE.defaultBlockState(), "thickness", thickness);
+			level.setBlock(ground.relative(direction, i + 1),
+					with(state, "vertical_direction", direction.getSerializedName()), 2);
+		}
+	}
+
+	private static BlockState with(BlockState state, String name, String value) {
+		return withValue(state, state.getBlock().getStateDefinition().getProperty(name), value);
+	}
+
+	private static <T extends Comparable<T>> BlockState withValue(BlockState state, Property<T> property, String value) {
+		return state.setValue(property, property.getValue(value).orElseThrow());
 	}
 
 	private static int index(int x, int y, int z, int height) {

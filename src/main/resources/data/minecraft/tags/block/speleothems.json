@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "amethystcaves:aridrock_spike"
+    "amethystcaves:aridrock_spike",
+    "amethystcaves:darkslate_spike"
   ]
 }

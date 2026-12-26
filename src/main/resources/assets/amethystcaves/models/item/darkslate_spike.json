@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "amethystcaves:block/darkslate_spike_up_tip"
+  }
+}

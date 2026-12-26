@@ -35,5 +35,11 @@
   "block.amethystcaves.darkslate_heat_level_1": "Pizarra oscura caliente (nivel 1)",
   "item.amethystcaves.darkslate_heat_level_1": "Pizarra oscura caliente (nivel 1)",
   "block.amethystcaves.darkslate_heat_level_2": "Pizarra oscura caliente (nivel 2)",
-  "item.amethystcaves.darkslate_heat_level_2": "Pizarra oscura caliente (nivel 2)"
+  "item.amethystcaves.darkslate_heat_level_2": "Pizarra oscura caliente (nivel 2)",
+  "block.amethystcaves.darkslate_spike": "Espeleotema de pizarra oscura",
+  "item.amethystcaves.darkslate_spike": "Espeleotema de pizarra oscura",
+  "block.amethystcaves.darkslate_cluster": "C\u00famulo de pizarra oscura",
+  "item.amethystcaves.darkslate_cluster": "C\u00famulo de pizarra oscura",
+  "block.amethystcaves.magmatic_geyser": "G\u00e9iser magm\u00e1tico",
+  "item.amethystcaves.magmatic_geyser": "G\u00e9iser magm\u00e1tico"
 }

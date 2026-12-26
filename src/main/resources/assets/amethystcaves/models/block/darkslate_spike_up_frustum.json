@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/pointed_dripstone",
+  "textures": {
+    "cross": "amethystcaves:block/darkslate_spike_up_frustum"
+  }
+}

@@ -35,5 +35,11 @@
   "block.amethystcaves.darkslate_heat_level_1": "Darkslate (Heat Level 1)",
   "item.amethystcaves.darkslate_heat_level_1": "Darkslate (Heat Level 1)",
   "block.amethystcaves.darkslate_heat_level_2": "Darkslate (Heat Level 2)",
-  "item.amethystcaves.darkslate_heat_level_2": "Darkslate (Heat Level 2)"
+  "item.amethystcaves.darkslate_heat_level_2": "Darkslate (Heat Level 2)",
+  "block.amethystcaves.darkslate_spike": "Darkslate Spike",
+  "item.amethystcaves.darkslate_spike": "Darkslate Spike",
+  "block.amethystcaves.darkslate_cluster": "Darkslate Cluster",
+  "item.amethystcaves.darkslate_cluster": "Darkslate Cluster",
+  "block.amethystcaves.magmatic_geyser": "Magmatic Geyser",
+  "item.amethystcaves.magmatic_geyser": "Magmatic Geyser"
 }

@@ -56,7 +56,7 @@ public final class ModBlocks {
 
 	// Mismo comportamiento que el pointed dripstone; crece bajo la roca árida.
 	public static final Block ARIDROCK_SPIKE = register("aridrock_spike",
-			ModBlocks::createSpike,
+			properties -> createSpike(properties, ARIDROCK),
 			BlockBehaviour.Properties.ofFullCopy(Blocks.POINTED_DRIPSTONE));
 
 	public static final Block ARID_DEEPSLATE = register("arid_deepslate",
@@ -74,6 +74,18 @@ public final class ModBlocks {
 	public static final Block DARKSLATE_HEAT_LEVEL_2 = register("darkslate_heat_level_2",
 			RotatedPillarBlock::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).lightLevel(state -> 3));
+
+	public static final Block DARKSLATE_SPIKE = register("darkslate_spike",
+			properties -> createSpike(properties, DARKSLATE_HEAT_LEVEL_2),
+			BlockBehaviour.Properties.ofFullCopy(Blocks.POINTED_DRIPSTONE));
+
+	public static final Block DARKSLATE_CLUSTER = register("darkslate_cluster",
+			DarkslateClusterBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).noCollision().noOcclusion().instabreak());
+
+	public static final Block MAGMATIC_GEYSER = register("magmatic_geyser",
+			Block::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).noOcclusion());
 
 	public static final Block ASPEN_LOG = register("aspen_log",
 			RotatedPillarBlock::new,
@@ -110,7 +122,7 @@ public final class ModBlocks {
 			BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE));
 
 	// Busca el constructor de PointedDripstoneBlock por tipos, sin depender de su orden.
-	private static Block createSpike(BlockBehaviour.Properties properties) {
+	private static Block createSpike(BlockBehaviour.Properties properties, Block base) {
 		try {
 			for (Constructor<?> constructor : PointedDripstoneBlock.class.getDeclaredConstructors()) {
 				Class<?>[] types = constructor.getParameterTypes();
@@ -121,9 +133,9 @@ public final class ModBlocks {
 					if (types[i] == BlockBehaviour.Properties.class) {
 						args[i] = properties;
 					} else if (types[i] == BlockState.class) {
-						args[i] = ARIDROCK.defaultBlockState();
+						args[i] = base.defaultBlockState();
 					} else if (types[i] == Block.class) {
-						args[i] = ARIDROCK;
+						args[i] = base;
 					} else {
 						usable = false;
 					}
@@ -175,6 +187,9 @@ public final class ModBlocks {
 			content.accept(DARKSLATE);
 			content.accept(DARKSLATE_HEAT_LEVEL_1);
 			content.accept(DARKSLATE_HEAT_LEVEL_2);
+			content.accept(DARKSLATE_SPIKE);
+			content.accept(DARKSLATE_CLUSTER);
+			content.accept(MAGMATIC_GEYSER);
 			content.accept(ASPEN_LOG);
 			content.accept(ASPEN_LEAVES);
 			content.accept(PRICKLY_VINES);
