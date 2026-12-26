@@ -84,7 +84,7 @@ public final class ModBlocks {
 			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).noCollision().noOcclusion().instabreak());
 
 	public static final Block MAGMATIC_GEYSER = register("magmatic_geyser",
-			Block::new,
+			MagmaticGeyserBlock::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).noOcclusion());
 
 	public static final Block ASPEN_LOG = register("aspen_log",

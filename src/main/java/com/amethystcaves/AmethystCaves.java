@@ -21,5 +21,6 @@ public class AmethystCaves implements ModInitializer {
 	@Override
 	public void onInitialize() {
 		ModBlocks.init();
+		MagmaticGeyserBlockEntity.init();
 	}
 }
