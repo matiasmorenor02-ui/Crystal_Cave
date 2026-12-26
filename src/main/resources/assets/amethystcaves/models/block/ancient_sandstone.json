@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "side": "amethystcaves:block/ancient_sandstone",
+    "top": "amethystcaves:block/ancient_sandstone_bottom",
+    "bottom": "amethystcaves:block/ancient_sandstone_bottom"
+  }
+}

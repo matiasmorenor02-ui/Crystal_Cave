@@ -7,6 +7,9 @@
     "amethystcaves:aridrock",
     "amethystcaves:arid_deepslate",
     "amethystcaves:darkslate",
-    "amethystcaves:redstone_cluster"
+    "amethystcaves:redstone_cluster",
+    "amethystcaves:ancient_sandstone",
+    "amethystcaves:layered_ancient_sandstone",
+    "amethystcaves:layered_sandstone"
   ]
 }

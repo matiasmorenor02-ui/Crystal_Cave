@@ -23,5 +23,11 @@
   "block.amethystcaves.prickly_vines_plant": "Tallo de enredaderas espinosas",
   "block.amethystcaves.redstone_cluster": "Cúmulo de redstone",
   "item.amethystcaves.redstone_cluster": "Cúmulo de redstone",
-  "biome.amethystcaves.desert_caves": "Cuevas desérticas"
+  "biome.amethystcaves.desert_caves": "Cuevas desérticas",
+  "block.amethystcaves.ancient_sandstone": "Arenisca antigua",
+  "item.amethystcaves.ancient_sandstone": "Arenisca antigua",
+  "block.amethystcaves.layered_ancient_sandstone": "Arenisca antigua estratificada",
+  "item.amethystcaves.layered_ancient_sandstone": "Arenisca antigua estratificada",
+  "block.amethystcaves.layered_sandstone": "Arenisca estratificada",
+  "item.amethystcaves.layered_sandstone": "Arenisca estratificada"
 }

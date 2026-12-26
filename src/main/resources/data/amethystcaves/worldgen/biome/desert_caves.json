@@ -135,7 +135,9 @@
       "minecraft:ore_lapis_buried",
       "minecraft:ore_copper"
     ],
-    [],
+    [
+      "amethystcaves:desert_dripstone"
+    ],
     [],
     [
       "amethystcaves:prickly_vines_hanging"

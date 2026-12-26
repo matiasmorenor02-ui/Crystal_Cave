@@ -3,8 +3,9 @@
 Añade dos biomas subterráneos: **Cuevas de amatista** y **Cuevas desérticas**.
 
 Cuevas desérticas (`amethystcaves:desert_caves`): solo bajo los desiertos, en todos ellos
-(salvo donde haya deep dark). Roca árida, pizarra profunda árida en Y negativa, suelos de
-arena antigua y enredaderas espinosas colgando.
+(salvo donde haya deep dark). Paredes de roca árida y areniscas, suelos de arena antigua
+(pizarra profunda árida solo en el suelo y en Y negativa), parches de estalactitas y
+estalagmitas, y enredaderas espinosas colgando.
 
 - Roca: bloque de amatista, calcita y amatista reforzada.
 - Cristales en suelo, techo y paredes: amatista, cristal reforzado y cristal de hielo morado.

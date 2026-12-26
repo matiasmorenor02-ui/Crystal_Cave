@@ -81,6 +81,18 @@ public final class ModBlocks {
 			properties -> new AmethystClusterBlock(7.0F, 10.0F, properties),
 			BlockBehaviour.Properties.ofFullCopy(Blocks.AMETHYST_CLUSTER));
 
+	public static final Block ANCIENT_SANDSTONE = register("ancient_sandstone",
+			Block::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE));
+
+	public static final Block LAYERED_ANCIENT_SANDSTONE = register("layered_ancient_sandstone",
+			Block::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE));
+
+	public static final Block LAYERED_SANDSTONE = register("layered_sandstone",
+			Block::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.SANDSTONE));
+
 	private static Block register(String name, Function<BlockBehaviour.Properties, Block> factory,
 			BlockBehaviour.Properties properties) {
 		Block block = registerWithoutItem(name, factory, properties);
@@ -107,6 +119,9 @@ public final class ModBlocks {
 			content.accept(PURPLE_ICE_CRYSTAL);
 			content.accept(ANCIENT_SAND);
 			content.accept(ARIDROCK);
+			content.accept(ANCIENT_SANDSTONE);
+			content.accept(LAYERED_ANCIENT_SANDSTONE);
+			content.accept(LAYERED_SANDSTONE);
 			content.accept(ARID_DEEPSLATE);
 			content.accept(DARKSLATE);
 			content.accept(ASPEN_LOG);

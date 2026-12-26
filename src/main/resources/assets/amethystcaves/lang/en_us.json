@@ -23,5 +23,11 @@
   "block.amethystcaves.prickly_vines_plant": "Prickly Vines Plant",
   "block.amethystcaves.redstone_cluster": "Redstone Cluster",
   "item.amethystcaves.redstone_cluster": "Redstone Cluster",
-  "biome.amethystcaves.desert_caves": "Desert Caves"
+  "biome.amethystcaves.desert_caves": "Desert Caves",
+  "block.amethystcaves.ancient_sandstone": "Ancient Sandstone",
+  "item.amethystcaves.ancient_sandstone": "Ancient Sandstone",
+  "block.amethystcaves.layered_ancient_sandstone": "Layered Ancient Sandstone",
+  "item.amethystcaves.layered_ancient_sandstone": "Layered Ancient Sandstone",
+  "block.amethystcaves.layered_sandstone": "Layered Sandstone",
+  "item.amethystcaves.layered_sandstone": "Layered Sandstone"
 }

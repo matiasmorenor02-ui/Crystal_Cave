@@ -1,6 +1,9 @@
 {
   "replace": false,
   "values": [
-    "amethystcaves:aridrock"
+    "amethystcaves:aridrock",
+    "amethystcaves:ancient_sandstone",
+    "amethystcaves:layered_ancient_sandstone",
+    "amethystcaves:layered_sandstone"
   ]
 }

@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "amethystcaves:aridrock",
+    "amethystcaves:arid_deepslate",
+    "amethystcaves:ancient_sand",
+    "amethystcaves:ancient_sandstone",
+    "amethystcaves:layered_ancient_sandstone",
+    "amethystcaves:layered_sandstone"
+  ]
+}
