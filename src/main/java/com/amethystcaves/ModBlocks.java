@@ -1,5 +1,6 @@
 package com.amethystcaves;
 
+import java.util.Optional;
 import java.util.function.Function;
 
 import com.amethystcaves.block.PricklyVinesBlock;
@@ -24,7 +25,6 @@ import net.minecraft.world.level.block.Blocks;
 import net.minecraft.world.level.block.ColoredFallingBlock;
 import net.minecraft.world.level.block.RotatedPillarBlock;
 import net.minecraft.world.level.block.UntintedParticleLeavesBlock;
-import net.minecraft.world.level.block.sounds.AmbientLeavesBlockSoundPlayer;
 import net.minecraft.world.level.block.state.BlockBehaviour;
 
 public final class ModBlocks {
@@ -66,7 +66,7 @@ public final class ModBlocks {
 	public static final Block ASPEN_LEAVES = register("aspen_leaves",
 			properties -> new UntintedParticleLeavesBlock(0.01F,
 					ColorParticleOption.create(ParticleTypes.TINTED_LEAVES, 0xFFD9A520),
-					AmbientLeavesBlockSoundPlayer.noAmbientSound(), properties),
+					Optional.empty(), properties),
 			BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LEAVES));
 
 	public static final Block PRICKLY_VINES = register("prickly_vines",
