@@ -67,6 +67,14 @@ public final class ModBlocks {
 			RotatedPillarBlock::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE));
 
+	public static final Block DARKSLATE_HEAT_LEVEL_1 = register("darkslate_heat_level_1",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE));
+
+	public static final Block DARKSLATE_HEAT_LEVEL_2 = register("darkslate_heat_level_2",
+			RotatedPillarBlock::new,
+			BlockBehaviour.Properties.ofFullCopy(Blocks.DEEPSLATE).lightLevel(state -> 3));
+
 	public static final Block ASPEN_LOG = register("aspen_log",
 			RotatedPillarBlock::new,
 			BlockBehaviour.Properties.ofFullCopy(Blocks.BIRCH_LOG));
@@ -165,6 +173,8 @@ public final class ModBlocks {
 			content.accept(LAYERED_SANDSTONE);
 			content.accept(ARID_DEEPSLATE);
 			content.accept(DARKSLATE);
+			content.accept(DARKSLATE_HEAT_LEVEL_1);
+			content.accept(DARKSLATE_HEAT_LEVEL_2);
 			content.accept(ASPEN_LOG);
 			content.accept(ASPEN_LEAVES);
 			content.accept(PRICKLY_VINES);

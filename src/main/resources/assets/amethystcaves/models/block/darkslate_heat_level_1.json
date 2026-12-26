@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "side": "amethystcaves:block/darkslate_heat_level_1",
+    "end": "amethystcaves:block/darkslate_heat_level_1_top"
+  }
+}

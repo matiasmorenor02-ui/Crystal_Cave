@@ -31,5 +31,9 @@
   "block.amethystcaves.layered_sandstone": "Arenisca estratificada",
   "item.amethystcaves.layered_sandstone": "Arenisca estratificada",
   "block.amethystcaves.aridrock_spike": "Espeleotema de roca \u00e1rida",
-  "item.amethystcaves.aridrock_spike": "Espeleotema de roca \u00e1rida"
+  "item.amethystcaves.aridrock_spike": "Espeleotema de roca \u00e1rida",
+  "block.amethystcaves.darkslate_heat_level_1": "Pizarra oscura caliente (nivel 1)",
+  "item.amethystcaves.darkslate_heat_level_1": "Pizarra oscura caliente (nivel 1)",
+  "block.amethystcaves.darkslate_heat_level_2": "Pizarra oscura caliente (nivel 2)",
+  "item.amethystcaves.darkslate_heat_level_2": "Pizarra oscura caliente (nivel 2)"
 }

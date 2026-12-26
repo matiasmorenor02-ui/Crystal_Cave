@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "amethystcaves:block/darkslate_heat_level_1",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "amethystcaves:block/darkslate_heat_level_1"
+    },
+    "axis=z": {
+      "model": "amethystcaves:block/darkslate_heat_level_1",
+      "x": 90
+    }
+  }
+}

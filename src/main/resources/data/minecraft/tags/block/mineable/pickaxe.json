@@ -10,6 +10,8 @@
     "amethystcaves:redstone_cluster",
     "amethystcaves:ancient_sandstone",
     "amethystcaves:layered_ancient_sandstone",
-    "amethystcaves:layered_sandstone"
+    "amethystcaves:layered_sandstone",
+    "amethystcaves:darkslate_heat_level_1",
+    "amethystcaves:darkslate_heat_level_2"
   ]
 }

@@ -31,5 +31,9 @@
   "block.amethystcaves.layered_sandstone": "Layered Sandstone",
   "item.amethystcaves.layered_sandstone": "Layered Sandstone",
   "block.amethystcaves.aridrock_spike": "Aridrock Spike",
-  "item.amethystcaves.aridrock_spike": "Aridrock Spike"
+  "item.amethystcaves.aridrock_spike": "Aridrock Spike",
+  "block.amethystcaves.darkslate_heat_level_1": "Darkslate (Heat Level 1)",
+  "item.amethystcaves.darkslate_heat_level_1": "Darkslate (Heat Level 1)",
+  "block.amethystcaves.darkslate_heat_level_2": "Darkslate (Heat Level 2)",
+  "item.amethystcaves.darkslate_heat_level_2": "Darkslate (Heat Level 2)"
 }
