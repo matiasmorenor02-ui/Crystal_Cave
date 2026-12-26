@@ -29,5 +29,9 @@ java {
 tasks.withType(JavaExec).configureEach {
 	if (name == 'runServer') {
 		standardInput = System.in
+		// Diagnóstico: Minecraft puede ocultar la causa de un fallo al generar chunks
+		if (System.getenv('SMOKE_DEBUG')) {
+			jvmArgs "-Xlog:exceptions=info:file=${rootProject.file('exceptions.log')}"
+		}
 	}
 }

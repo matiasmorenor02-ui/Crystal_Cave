@@ -3,14 +3,15 @@
 set -uo pipefail
 mkdir -p run
 echo "eula=true" > run/eula.txt
-rm -f server.in server.log
+rm -f server.in server.log exceptions.log
 mkfifo server.in
-./gradlew runServer --console=plain < server.in > server.log 2>&1 &
+SMOKE_DEBUG=1 ./gradlew runServer --console=plain < server.in > server.log 2>&1 &
 pid=$!
 exec 3> server.in
 
 for _ in $(seq 1 600); do
   grep -q 'Done (' server.log && break
+  grep -q 'Exception generating new chunk' server.log && { sleep 5; break; }
   kill -0 "$pid" 2>/dev/null || break
   sleep 1
 done
@@ -27,6 +28,13 @@ kill "$pid" 2>/dev/null
 exec 3>&-
 rm -f server.in
 cat server.log
+
+if grep -q 'Exception generating new chunk' server.log; then
+  echo "=== causa: primeras excepciones antes del fallo ==="
+  grep -a -E "java/lang/(IllegalState|IllegalArgument|NullPointer|ClassCast|ArrayIndexOutOfBounds|IndexOutOfBounds|UnsupportedOperation|StackOverflow|AbstractMethod)|ConcurrentModification|amethystcaves" exceptions.log \
+    | sed -E 's/^\[[^]]*\]\[[^]]*\]\[[^]]*\] *//; s/0x[0-9a-f]+//g' | awk '!visto[$0]++' | head -60
+  echo "::error::El servidor falló al generar chunks (ver la causa arriba)"; exit 1
+fi
 
 if grep -Eq '(ERROR|Parsing error|Couldn.t (parse|load)).*amethystcaves' server.log; then
   echo "::error::Hay datos del mod que no cargan"; exit 1
