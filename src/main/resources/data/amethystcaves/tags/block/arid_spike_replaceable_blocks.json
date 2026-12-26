@@ -1,0 +1,16 @@
+{
+  "values": [
+    "#minecraft:base_stone_overworld",
+    "#minecraft:terracotta",
+    "minecraft:sand",
+    "minecraft:red_sand",
+    "minecraft:sandstone",
+    "minecraft:red_sandstone",
+    "minecraft:packed_mud",
+    "amethystcaves:aridrock",
+    "amethystcaves:layered_ancient_sandstone",
+    "amethystcaves:ancient_sand",
+    "amethystcaves:arid_deepslate"
+  ],
+  "replace": false
+}

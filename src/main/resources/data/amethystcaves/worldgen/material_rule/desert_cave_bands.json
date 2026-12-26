@@ -6,7 +6,7 @@
       "if_true": {
         "type": "minecraft:stone_depth",
         "add_surface_depth": false,
-        "offset": 1,
+        "offset": 0,
         "secondary_depth_range": 0,
         "surface_type": "floor"
       },
@@ -26,27 +26,18 @@
               }
             },
             "then_run": {
-              "type": "minecraft:sequence",
-              "sequence": [
-                {
-                  "type": "minecraft:condition",
-                  "if_true": {
-                    "type": "minecraft:noise_threshold",
-                    "is_3d": true,
-                    "noise": "amethystcaves:deepslate_patches",
-                    "min_threshold": 0.25,
-                    "max_threshold": 100.0
-                  },
-                  "then_run": {
-                    "type": "minecraft:block",
-                    "result_state": "amethystcaves:ancient_sand"
-                  }
-                },
-                {
-                  "type": "minecraft:block",
-                  "result_state": "amethystcaves:arid_deepslate"
-                }
-              ]
+              "type": "minecraft:condition",
+              "if_true": {
+                "type": "minecraft:noise_threshold",
+                "noise": "amethystcaves:arid_patches",
+                "min_threshold": 0.35,
+                "max_threshold": 100.0,
+                "is_3d": true
+              },
+              "then_run": {
+                "type": "minecraft:block",
+                "result_state": "amethystcaves:arid_deepslate"
+              }
             }
           },
           {
@@ -60,10 +51,9 @@
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:noise_threshold",
-        "is_3d": true,
-        "noise": "amethystcaves:amethyst_bands",
-        "min_threshold": -0.45,
-        "max_threshold": -0.25
+        "noise": "amethystcaves:stripey",
+        "min_threshold": -0.1,
+        "max_threshold": 0.1
       },
       "then_run": {
         "type": "minecraft:block",
@@ -74,28 +64,43 @@
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:noise_threshold",
-        "is_3d": true,
-        "noise": "amethystcaves:amethyst_bands",
-        "min_threshold": -0.1,
-        "max_threshold": 0.1
+        "noise": "amethystcaves:stripey",
+        "min_threshold": 0.5,
+        "max_threshold": 0.6
       },
       "then_run": {
         "type": "minecraft:block",
-        "result_state": "amethystcaves:ancient_sandstone"
+        "result_state": "amethystcaves:layered_ancient_sandstone"
       }
     },
     {
       "type": "minecraft:condition",
       "if_true": {
         "type": "minecraft:noise_threshold",
-        "is_3d": true,
-        "noise": "amethystcaves:amethyst_bands",
-        "min_threshold": 0.25,
-        "max_threshold": 0.45
+        "noise": "amethystcaves:stripey",
+        "min_threshold": -0.6,
+        "max_threshold": -0.5
       },
       "then_run": {
         "type": "minecraft:block",
-        "result_state": "amethystcaves:layered_sandstone"
+        "result_state": "amethystcaves:layered_ancient_sandstone"
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:vertical_gradient",
+        "random_name": "minecraft:deepslate",
+        "true_at_and_below": {
+          "absolute": 0
+        },
+        "false_at_and_above": {
+          "absolute": 8
+        }
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "minecraft:deepslate"
       }
     },
     {

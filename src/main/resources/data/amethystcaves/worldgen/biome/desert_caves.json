@@ -1,10 +1,18 @@
 {
   "attributes": {
+    "minecraft:audio/ambient_sounds": {
+      "mood": {
+        "block_search_extent": 8,
+        "offset": 2.0,
+        "sound": "minecraft:ambient.cave",
+        "tick_delay": 6000
+      }
+    },
     "minecraft:audio/background_music": {
       "default": {
         "max_delay": 24000,
         "min_delay": 12000,
-        "sound": "minecraft:music.overworld.desert"
+        "sound": "minecraft:music.overworld.dripstone_caves"
       }
     },
     "minecraft:gameplay/natural_mob_spawns": {
@@ -27,17 +35,17 @@
             {
               "type": "minecraft:zombie",
               "count": 4,
-              "weight": 19
+              "weight": 95
             },
             {
               "type": "minecraft:zombie_villager",
               "count": 1,
-              "weight": 1
+              "weight": 5
             },
             {
               "type": "minecraft:skeleton",
               "count": 4,
-              "weight": 50
+              "weight": 100
             },
             {
               "type": "minecraft:creeper",
@@ -62,16 +70,6 @@
               "type": "minecraft:witch",
               "count": 1,
               "weight": 5
-            },
-            {
-              "type": "minecraft:husk",
-              "count": 4,
-              "weight": 80
-            },
-            {
-              "type": "minecraft:parched",
-              "count": 4,
-              "weight": 50
             }
           ],
           "underground_water_creature": [
@@ -89,9 +87,18 @@
       },
       "modifier": "overlay"
     },
-    "minecraft:gameplay/snow_golem_melts": true,
-    "minecraft:visual/sky_color": "#6eb1ff",
-    "minecraft:visual/fog_color": "#8a6a45"
+    "minecraft:visual/ambient_particles": [
+      {
+        "particle": {
+          "type": "minecraft:falling_dust",
+          "block_state": "amethystcaves:ancient_sand"
+        },
+        "probability": 0.0025
+      }
+    ],
+    "minecraft:visual/sky_color": "#be6819",
+    "minecraft:visual/sky_light_factor": 0.0,
+    "minecraft:visual/water_fog_color": "#050533"
   },
   "carvers": [
     "minecraft:cave",
@@ -100,16 +107,21 @@
   ],
   "downfall": 0.0,
   "effects": {
-    "water_color": "#3f76e4"
+    "foliage_color": "#6b6b6b",
+    "grass_color": "#6b6b6b",
+    "water_color": "#3f86e4"
   },
   "features": [
     [],
     [
       "minecraft:lake_lava_underground",
-      "minecraft:lake_lava_surface"
+      "minecraft:lake_lava_surface",
+      "amethystcaves:arid_rooted_spring"
     ],
     [
-      "minecraft:amethyst_geode"
+      "minecraft:amethyst_geode",
+      "amethystcaves:hoodoo_1",
+      "amethystcaves:hoodoo_2"
     ],
     [
       "minecraft:monster_room",
@@ -118,28 +130,40 @@
     [],
     [],
     [
-      "minecraft:ore_coal_upper",
-      "minecraft:ore_coal_lower",
-      "minecraft:ore_iron_upper",
-      "minecraft:ore_iron_middle",
-      "minecraft:ore_iron_small",
-      "minecraft:ore_gold",
-      "minecraft:ore_gold_lower",
-      "minecraft:ore_redstone",
-      "minecraft:ore_redstone_lower",
-      "minecraft:ore_diamond",
-      "minecraft:ore_diamond_medium",
-      "minecraft:ore_diamond_large",
-      "minecraft:ore_diamond_buried",
-      "minecraft:ore_lapis",
-      "minecraft:ore_lapis_buried",
-      "minecraft:ore_copper"
+      "amethystcaves:underground_ore_coal_lower",
+      "amethystcaves:underground_ore_coal_upper",
+      "amethystcaves:underground_ore_copper",
+      "amethystcaves:underground_ore_copper_large",
+      "amethystcaves:underground_ore_iron_middle",
+      "amethystcaves:underground_ore_iron_small",
+      "amethystcaves:underground_ore_iron_upper",
+      "amethystcaves:underground_ore_gold",
+      "amethystcaves:underground_ore_gold_lower",
+      "amethystcaves:underground_ore_redstone",
+      "amethystcaves:underground_ore_redstone_lower",
+      "amethystcaves:underground_ore_lapis",
+      "amethystcaves:underground_ore_lapis_buried",
+      "amethystcaves:underground_ore_diamond",
+      "amethystcaves:underground_ore_diamond_buried",
+      "amethystcaves:underground_ore_diamond_large",
+      "amethystcaves:underground_ore_diamond_medium",
+      "amethystcaves:underground_ore_emerald",
+      "amethystcaves:gold_extra"
     ],
     [
-      "amethystcaves:desert_dripstone"
+      "amethystcaves:arid_spike_cluster",
+      "amethystcaves:arid_spike"
     ],
-    [],
     [
+      "minecraft:spring_water",
+      "minecraft:spring_lava"
+    ],
+    [
+      "minecraft:glow_lichen",
+      "minecraft:brown_mushroom_normal",
+      "minecraft:red_mushroom_normal",
+      "amethystcaves:arid_vegetation_patch",
+      "amethystcaves:giant_dead_bush",
       "amethystcaves:prickly_vines_hanging"
     ],
     [

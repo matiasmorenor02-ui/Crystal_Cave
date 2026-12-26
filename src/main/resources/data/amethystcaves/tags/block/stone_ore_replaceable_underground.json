@@ -1,0 +1,14 @@
+{
+  "values": [
+    "minecraft:packed_mud",
+    "minecraft:moss_block",
+    "minecraft:mycelium",
+    "minecraft:terracotta",
+    "minecraft:red_sandstone",
+    "minecraft:orange_terracotta",
+    "#minecraft:stone_ore_replaceables",
+    "amethystcaves:aridrock",
+    "amethystcaves:layered_ancient_sandstone"
+  ],
+  "replace": false
+}
