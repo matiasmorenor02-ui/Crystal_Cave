@@ -22,5 +22,6 @@
   "item.amethystcaves.prickly_vines": "Enredaderas espinosas",
   "block.amethystcaves.prickly_vines_plant": "Tallo de enredaderas espinosas",
   "block.amethystcaves.redstone_cluster": "Cúmulo de redstone",
-  "item.amethystcaves.redstone_cluster": "Cúmulo de redstone"
+  "item.amethystcaves.redstone_cluster": "Cúmulo de redstone",
+  "biome.amethystcaves.desert_caves": "Cuevas desérticas"
 }

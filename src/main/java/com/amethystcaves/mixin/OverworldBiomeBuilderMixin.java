@@ -34,5 +34,14 @@ public class OverworldBiomeBuilderMixin {
 				Climate.Parameter.span(0.2F, 0.9F),     // profundidad (subterráneo)
 				Climate.Parameter.span(0.35F, 0.6F),    // rareza (positiva)
 				0.26F), AmethystCaves.AMETHYST_CAVES));
+
+		// Las cuevas desérticas solo se "inscriben" aquí (para que existan sus features
+		// y /locate). Con offset 1.0 nunca ganan por clima: quien las coloca es
+		// ClimateParameterListMixin, justo debajo de los desiertos.
+		output.accept(Pair.of(Climate.parameters(
+				full, full, full, full,
+				Climate.Parameter.span(0.2F, 0.9F),
+				full,
+				1.0F), AmethystCaves.DESERT_CAVES));
 	}
 }

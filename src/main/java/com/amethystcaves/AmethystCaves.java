@@ -11,6 +11,9 @@ public class AmethystCaves implements ModInitializer {
 	public static final ResourceKey<Biome> AMETHYST_CAVES =
 			ResourceKey.create(Registries.BIOME, id("amethyst_caves"));
 
+	public static final ResourceKey<Biome> DESERT_CAVES =
+			ResourceKey.create(Registries.BIOME, id("desert_caves"));
+
 	public static Identifier id(String path) {
 		return Identifier.fromNamespaceAndPath(MOD_ID, path);
 	}

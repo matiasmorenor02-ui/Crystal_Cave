@@ -1,6 +1,7 @@
 {
   "replace": false,
   "values": [
-    "amethystcaves:amethyst_caves"
+    "amethystcaves:amethyst_caves",
+    "amethystcaves:desert_caves"
   ]
 }

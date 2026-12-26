@@ -1,0 +1,40 @@
+{
+  "type": "minecraft:sequence",
+  "sequence": [
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:stone_depth",
+        "add_surface_depth": false,
+        "offset": 1,
+        "secondary_depth_range": 0,
+        "surface_type": "floor"
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "amethystcaves:ancient_sand"
+      }
+    },
+    {
+      "type": "minecraft:condition",
+      "if_true": {
+        "type": "minecraft:vertical_gradient",
+        "random_name": "minecraft:deepslate",
+        "true_at_and_below": {
+          "absolute": 0
+        },
+        "false_at_and_above": {
+          "absolute": 8
+        }
+      },
+      "then_run": {
+        "type": "minecraft:block",
+        "result_state": "amethystcaves:arid_deepslate"
+      }
+    },
+    {
+      "type": "minecraft:block",
+      "result_state": "amethystcaves:aridrock"
+    }
+  ]
+}

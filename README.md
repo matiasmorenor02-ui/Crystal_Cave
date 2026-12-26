@@ -1,6 +1,10 @@
 # Amethyst Caves (Fabric, Minecraft 26.4)
 
-Añade un bioma subterráneo: **Cuevas de amatista**.
+Añade dos biomas subterráneos: **Cuevas de amatista** y **Cuevas desérticas**.
+
+Cuevas desérticas (`amethystcaves:desert_caves`): solo bajo los desiertos, en todos ellos
+(salvo donde haya deep dark). Roca árida, pizarra profunda árida en Y negativa, suelos de
+arena antigua y enredaderas espinosas colgando.
 
 - Roca: bloque de amatista, calcita y amatista reforzada.
 - Cristales en suelo, techo y paredes: amatista, cristal reforzado y cristal de hielo morado.
@@ -8,8 +12,7 @@ Añade un bioma subterráneo: **Cuevas de amatista**.
 - Receta: bloque de amatista + calcita = amatista reforzada.
 
 Bloques extra (por ahora solo en creativo o con `/give`, no se generan en el mundo):
-arena antigua, roca árida, pizarra profunda árida, pizarra oscura, tronco y hojas de álamo temblón,
-enredaderas espinosas y cúmulo de redstone.
+pizarra oscura, tronco y hojas de álamo temblón y cúmulo de redstone.
 
 Requiere Fabric Loader 0.20.1+, Fabric API y Java 25. No usa TerraBlender.
 

@@ -22,5 +22,6 @@
   "item.amethystcaves.prickly_vines": "Prickly Vines",
   "block.amethystcaves.prickly_vines_plant": "Prickly Vines Plant",
   "block.amethystcaves.redstone_cluster": "Redstone Cluster",
-  "item.amethystcaves.redstone_cluster": "Redstone Cluster"
+  "item.amethystcaves.redstone_cluster": "Redstone Cluster",
+  "biome.amethystcaves.desert_caves": "Desert Caves"
 }
