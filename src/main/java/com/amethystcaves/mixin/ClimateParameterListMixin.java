@@ -19,13 +19,17 @@ import net.minecraft.world.level.biome.Climate;
 
 /**
  * Pone las cuevas desérticas bajo tierra en toda columna cuyo bioma de superficie sea
- * desierto. Fuera de los desiertos no cambia nada.
+ * desierto, y a veces bajo badlands y manglares. En el resto no cambia nada.
  */
 @Mixin(Climate.ParameterList.class)
 public abstract class ClimateParameterListMixin<T> {
-	/** Profundidad desde la que empieza la cueva (0.05, unos 6 bloques bajo la superficie; cuantizada como en Climate). */
+	/** Profundidad desde la que empieza la cueva (0.12, unos 15 bloques: bajo la arenisca; cuantizada como en Climate). */
 	@Unique
-	private static final long amethystcaves$MIN_DEPTH = 500L;
+	private static final long amethystcaves$MIN_DEPTH = 1200L;
+
+	/** Fuera del desierto solo aparecen donde la rareza supera este valor (no siempre). */
+	@Unique
+	private static final long amethystcaves$MIN_WEIRDNESS_OUTSIDE_DESERT = 1500L;
 
 	@Unique
 	private T amethystcaves$desertCaves;
@@ -53,7 +57,17 @@ public abstract class ClimateParameterListMixin<T> {
 		T surface = this.findValue(new Climate.TargetPoint(target.temperature(), target.humidity(),
 				target.continentalness(), target.erosion(), 0L, target.weirdness()));
 
-		if (!(surface instanceof Holder<?> holder) || !holder.is((ResourceKey) Biomes.DESERT)) {
+		if (!(surface instanceof Holder<?> holder)) {
+			return;
+		}
+
+		boolean desert = holder.is((ResourceKey) Biomes.DESERT);
+		boolean occasional = holder.is((ResourceKey) Biomes.BADLANDS)
+				|| holder.is((ResourceKey) Biomes.ERODED_BADLANDS)
+				|| holder.is((ResourceKey) Biomes.WOODED_BADLANDS)
+				|| holder.is((ResourceKey) Biomes.MANGROVE_SWAMP);
+
+		if (!desert && !(occasional && target.weirdness() > amethystcaves$MIN_WEIRDNESS_OUTSIDE_DESERT)) {
 			return;
 		}
 
